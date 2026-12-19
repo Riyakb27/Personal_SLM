@@ -1,0 +1,953 @@
+{
+  "test_metrics": {
+    "total_questions": 103,
+    "correct_answers": 73,
+    "exact_match_accuracy_pct": 70.87,
+    "token_f1_pct": 74.0,
+    "known_questions": 86,
+    "known_correct": 61,
+    "unknown_questions": 17,
+    "unknown_refused": 12,
+    "known_wrongly_refused": 21
+  },
+  "train_sample_metrics": {
+    "total_questions": 30,
+    "correct_answers": 30,
+    "exact_match_accuracy_pct": 100.0,
+    "token_f1_pct": 100.0,
+    "known_questions": 21,
+    "known_correct": 21,
+    "unknown_questions": 9,
+    "unknown_refused": 9,
+    "known_wrongly_refused": 0
+  },
+  "predictions": [
+    {
+      "question": "May I know your name?",
+      "expected": "My name is Riya K B.",
+      "predicted": "Yes, AI is one of my skills.",
+      "exact_match": 0,
+      "f1": 0.3077,
+      "confidence": 0.986,
+      "is_unknown": false
+    },
+    {
+      "question": "What is your full name?",
+      "expected": "My name is Riya K B.",
+      "predicted": "My name is Riya K B.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Say something about you.",
+      "expected": "I am a III-year computer and communication student who loves building practical applications.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.1,
+      "confidence": 0.726,
+      "is_unknown": false
+    },
+    {
+      "question": "Give me a short introduction.",
+      "expected": "I am a III-year computer and communication student who loves building practical applications.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.1,
+      "confidence": 0.936,
+      "is_unknown": false
+    },
+    {
+      "question": "What is your current city?",
+      "expected": "I live in Coimbatore, India.",
+      "predicted": "I live in Coimbatore, India.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.902,
+      "is_unknown": false
+    },
+    {
+      "question": "Where do you stay?",
+      "expected": "I live in Coimbatore, India.",
+      "predicted": "My college is Kathir College of Engineering.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.991,
+      "is_unknown": false
+    },
+    {
+      "question": "Where are you studying?",
+      "expected": "My college is Kathir College of Engineering.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.771,
+      "is_unknown": false
+    },
+    {
+      "question": "What college are you in?",
+      "expected": "My college is Kathir College of Engineering.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.797,
+      "is_unknown": false
+    },
+    {
+      "question": "Tell me about your education.",
+      "expected": "I am pursuing B.E. in Computer and communication Engineering.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.125,
+      "confidence": 0.769,
+      "is_unknown": false
+    },
+    {
+      "question": "What is your field of study?",
+      "expected": "I am pursuing B.E. in Computer and communication Engineering.",
+      "predicted": "My college is Kathir College of Engineering.",
+      "exact_match": 0,
+      "f1": 0.125,
+      "confidence": 0.959,
+      "is_unknown": false
+    },
+    {
+      "question": "When do you complete your course?",
+      "expected": "I will graduate in 2028.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.1667,
+      "confidence": 0.423,
+      "is_unknown": false
+    },
+    {
+      "question": "Graduation year?",
+      "expected": "I will graduate in 2028.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.1667,
+      "confidence": 0.829,
+      "is_unknown": false
+    },
+    {
+      "question": "What is your academic score?",
+      "expected": "My CGPA is 8.6.",
+      "predicted": "I will graduate in 2028.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.907,
+      "is_unknown": false
+    },
+    {
+      "question": "What CGPA do you have?",
+      "expected": "My CGPA is 8.6.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.525,
+      "is_unknown": false
+    },
+    {
+      "question": "What can you do?",
+      "expected": "My skills are Python, HTML, CSS, JavaScript, AI, Git and Flask.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.964,
+      "is_unknown": false
+    },
+    {
+      "question": "What are you good at?",
+      "expected": "My skills are Python, HTML, CSS, JavaScript, AI, Git and Flask.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.502,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you have experience with Python?",
+      "expected": "Yes, Python is one of my skills.",
+      "predicted": "Yes, Python is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Can you use Python?",
+      "expected": "Yes, Python is one of my skills.",
+      "predicted": "Yes, Python is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know HTML?",
+      "expected": "Yes, HTML is one of my skills.",
+      "predicted": "Yes, HTML is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with HTML?",
+      "expected": "Yes, HTML is one of my skills.",
+      "predicted": "Yes, HTML is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with CSS?",
+      "expected": "Yes, CSS is one of my skills.",
+      "predicted": "Yes, CSS is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.964,
+      "is_unknown": false
+    },
+    {
+      "question": "Can you use CSS?",
+      "expected": "Yes, CSS is one of my skills.",
+      "predicted": "Yes, CSS is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.996,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with JavaScript?",
+      "expected": "Yes, JavaScript is one of my skills.",
+      "predicted": "Yes, JavaScript is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.995,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know JavaScript?",
+      "expected": "Yes, JavaScript is one of my skills.",
+      "predicted": "Yes, JavaScript is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with AI?",
+      "expected": "Yes, AI is one of my skills.",
+      "predicted": "Yes, AI is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.992,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with AI?",
+      "expected": "Yes, AI is one of my skills.",
+      "predicted": "Yes, AI is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "Can you use Git?",
+      "expected": "Yes, Git is one of my skills.",
+      "predicted": "Yes, Git is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.997,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with Git?",
+      "expected": "Yes, Git is one of my skills.",
+      "predicted": "Yes, Git is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.997,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know Flask?",
+      "expected": "Yes, Flask is one of my skills.",
+      "predicted": "Yes, Flask is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.989,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with Flask?",
+      "expected": "Yes, Flask is one of my skills.",
+      "predicted": "Yes, Flask is one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.997,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know Java?",
+      "expected": "No, Java is not one of my skills.",
+      "predicted": "No, Java is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with Java?",
+      "expected": "No, Java is not one of my skills.",
+      "predicted": "No, Java is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you skilled in C++?",
+      "expected": "No, C++ is not one of my skills.",
+      "predicted": "No, C++ is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.997,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know C++?",
+      "expected": "No, C++ is not one of my skills.",
+      "predicted": "No, C++ is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.997,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with C#?",
+      "expected": "No, C# is not one of my skills.",
+      "predicted": "No, C# is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you skilled in C#?",
+      "expected": "No, C# is not one of my skills.",
+      "predicted": "No, C# is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Can you use Rust?",
+      "expected": "No, Rust is not one of my skills.",
+      "predicted": "No, Rust is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.997,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know Rust?",
+      "expected": "No, Rust is not one of my skills.",
+      "predicted": "No, Rust is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.977,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know Go?",
+      "expected": "No, Go is not one of my skills.",
+      "predicted": "No, Go is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.994,
+      "is_unknown": false
+    },
+    {
+      "question": "Is Go one of your skills?",
+      "expected": "No, Go is not one of my skills.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.721,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with Kotlin?",
+      "expected": "No, Kotlin is not one of my skills.",
+      "predicted": "No, Kotlin is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.997,
+      "is_unknown": false
+    },
+    {
+      "question": "Is Kotlin one of your skills?",
+      "expected": "No, Kotlin is not one of my skills.",
+      "predicted": "No, Kotlin is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.997,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you have experience with Swift?",
+      "expected": "No, Swift is not one of my skills.",
+      "predicted": "No, Swift is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with Swift?",
+      "expected": "No, Swift is not one of my skills.",
+      "predicted": "No, Swift is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with PHP?",
+      "expected": "No, PHP is not one of my skills.",
+      "predicted": "No, PHP is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know PHP?",
+      "expected": "No, PHP is not one of my skills.",
+      "predicted": "No, PHP is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "Can you use Ruby?",
+      "expected": "No, Ruby is not one of my skills.",
+      "predicted": "No, Ruby is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with Ruby?",
+      "expected": "No, Ruby is not one of my skills.",
+      "predicted": "No, Ruby is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with MATLAB?",
+      "expected": "No, MATLAB is not one of my skills.",
+      "predicted": "No, MATLAB is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you have experience with MATLAB?",
+      "expected": "No, MATLAB is not one of my skills.",
+      "predicted": "No, MATLAB is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with TensorFlow?",
+      "expected": "No, TensorFlow is not one of my skills.",
+      "predicted": "No, TensorFlow is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Can you use TensorFlow?",
+      "expected": "No, TensorFlow is not one of my skills.",
+      "predicted": "No, TensorFlow is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you skilled in Docker?",
+      "expected": "No, Docker is not one of my skills.",
+      "predicted": "No, Docker is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.996,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you have experience with Docker?",
+      "expected": "No, Docker is not one of my skills.",
+      "predicted": "No, Docker is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.986,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you skilled in Kubernetes?",
+      "expected": "No, Kubernetes is not one of my skills.",
+      "predicted": "No, Kubernetes is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with Kubernetes?",
+      "expected": "No, Kubernetes is not one of my skills.",
+      "predicted": "No, Kubernetes is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you have experience with AWS?",
+      "expected": "No, AWS is not one of my skills.",
+      "predicted": "No, AWS is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you familiar with AWS?",
+      "expected": "No, AWS is not one of my skills.",
+      "predicted": "No, AWS is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.995,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you know MongoDB?",
+      "expected": "No, MongoDB is not one of my skills.",
+      "predicted": "No, MongoDB is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": false
+    },
+    {
+      "question": "Can you use MongoDB?",
+      "expected": "No, MongoDB is not one of my skills.",
+      "predicted": "No, MongoDB is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "Are you skilled in Angular?",
+      "expected": "No, Angular is not one of my skills.",
+      "predicted": "No, Angular is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Have you worked with Angular?",
+      "expected": "No, Angular is not one of my skills.",
+      "predicted": "No, Angular is not one of my skills.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "Which projects did you work on?",
+      "expected": "My projects are Smart Attendance System, Crop Disease Detector and Expense Tracker.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.659,
+      "is_unknown": false
+    },
+    {
+      "question": "Do you have any projects?",
+      "expected": "My projects are Smart Attendance System, Crop Disease Detector and Expense Tracker.",
+      "predicted": "My projects are Smart Attendance System, Crop Disease Detector and Expense Tracker.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "Tell me about Smart Attendance System.",
+      "expected": "I built a face recognition system that marks student attendance automatically from a classroom camera.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.1818,
+      "confidence": 0.666,
+      "is_unknown": false
+    },
+    {
+      "question": "What is Smart Attendance System about?",
+      "expected": "I built a face recognition system that marks student attendance automatically from a classroom camera.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.1818,
+      "confidence": 0.571,
+      "is_unknown": false
+    },
+    {
+      "question": "What is the tech stack of Smart Attendance System?",
+      "expected": "In Smart Attendance System, I used Python, OpenCV and Flask.",
+      "predicted": "In Smart Attendance System, I used Python, OpenCV and Flask.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.946,
+      "is_unknown": false
+    },
+    {
+      "question": "What technologies did you use in Smart Attendance System?",
+      "expected": "In Smart Attendance System, I used Python, OpenCV and Flask.",
+      "predicted": "In Smart Attendance System, I used Python, OpenCV and Flask.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.964,
+      "is_unknown": false
+    },
+    {
+      "question": "Describe Crop Disease Detector.",
+      "expected": "I trained a CNN that detects leaf diseases from photos and suggests simple treatments for farmers.",
+      "predicted": "I trained a CNN that detects leaf diseases from photos and suggests simple treatments for farmers.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.871,
+      "is_unknown": false
+    },
+    {
+      "question": "Explain your project Crop Disease Detector.",
+      "expected": "I trained a CNN that detects leaf diseases from photos and suggests simple treatments for farmers.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.1739,
+      "confidence": 0.531,
+      "is_unknown": false
+    },
+    {
+      "question": "What technologies did you use in Crop Disease Detector?",
+      "expected": "In Crop Disease Detector, I used Python, PyTorch and Streamlit.",
+      "predicted": "In Crop Disease Detector, I used Python, PyTorch and Streamlit.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": false
+    },
+    {
+      "question": "What is the tech stack of Crop Disease Detector?",
+      "expected": "In Crop Disease Detector, I used Python, PyTorch and Streamlit.",
+      "predicted": "In Crop Disease Detector, I used Python, PyTorch and Streamlit.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.989,
+      "is_unknown": false
+    },
+    {
+      "question": "What does Expense Tracker do?",
+      "expected": "I created a web app that records daily expenses and shows monthly spending charts.",
+      "predicted": "I created a web app that records daily expenses and shows monthly spending charts.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.992,
+      "is_unknown": false
+    },
+    {
+      "question": "Explain your project Expense Tracker.",
+      "expected": "I created a web app that records daily expenses and shows monthly spending charts.",
+      "predicted": "I created a web app that records daily expenses and shows monthly spending charts.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.956,
+      "is_unknown": false
+    },
+    {
+      "question": "What tools were used for Expense Tracker?",
+      "expected": "In Expense Tracker, I used Flask, SQL and JavaScript.",
+      "predicted": "In Expense Tracker, I used Flask, SQL and JavaScript.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.974,
+      "is_unknown": false
+    },
+    {
+      "question": "Which languages did you use in Expense Tracker?",
+      "expected": "In Expense Tracker, I used Flask, SQL and JavaScript.",
+      "predicted": "In Expense Tracker, I used Flask, SQL and JavaScript.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.992,
+      "is_unknown": false
+    },
+    {
+      "question": "What are your previous jobs?",
+      "expected": "I have worked at Smart yugam Academy and BrightApps.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.25,
+      "confidence": 0.792,
+      "is_unknown": false
+    },
+    {
+      "question": "List your internships or jobs.",
+      "expected": "I have worked at Smart yugam Academy and BrightApps.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.25,
+      "confidence": 0.571,
+      "is_unknown": false
+    },
+    {
+      "question": "What did you do at Smart yugam Academy?",
+      "expected": "I worked as Gen AI intern at Smart yugam Academy for 1 month. I learned gen ai .",
+      "predicted": "I worked as Gen AI intern at Smart yugam Academy for 1 month. I learned gen ai .",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "What work did you do at Smart yugam Academy?",
+      "expected": "I worked as Gen AI intern at Smart yugam Academy for 1 month. I learned gen ai .",
+      "predicted": "I worked as Gen AI intern at Smart yugam Academy for 1 month. I learned gen ai .",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": false
+    },
+    {
+      "question": "Tell me about your experience at BrightApps.",
+      "expected": "I worked as Web Development Intern at BrightApps for 2 months. I built REST APIs and fixed bugs in a customer dashboard.",
+      "predicted": "I worked as Web Development Intern at BrightApps for 2 months. I built REST APIs and fixed bugs in a customer dashboard.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.993,
+      "is_unknown": false
+    },
+    {
+      "question": "What was your role at BrightApps?",
+      "expected": "I worked as Web Development Intern at BrightApps for 2 months. I built REST APIs and fixed bugs in a customer dashboard.",
+      "predicted": "I worked as Web Development Intern at BrightApps for 2 months. I built REST APIs and fixed bugs in a customer dashboard.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.97,
+      "is_unknown": false
+    },
+    {
+      "question": "What do you like to do?",
+      "expected": "My interests are Painting, chess, photography and open-source projects.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.532,
+      "is_unknown": false
+    },
+    {
+      "question": "Tell me about your hobbies.",
+      "expected": "My interests are Painting, chess, photography and open-source projects.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.78,
+      "is_unknown": false
+    },
+    {
+      "question": "Hi",
+      "expected": "Hello! I can answer questions about Riya K B.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.25,
+      "confidence": 0.56,
+      "is_unknown": false
+    },
+    {
+      "question": "Hello",
+      "expected": "Hello! I can answer questions about Riya K B.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 0,
+      "f1": 0.25,
+      "confidence": 0.725,
+      "is_unknown": false
+    },
+    {
+      "question": "Will it rain tomorrow?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.926,
+      "is_unknown": true
+    },
+    {
+      "question": "Who is the richest person?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": true
+    },
+    {
+      "question": "Who is Elon Musk?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "My skills are Python, HTML, CSS, JavaScript, AI, Git and Flask.",
+      "exact_match": 0,
+      "f1": 0.0,
+      "confidence": 0.978,
+      "is_unknown": true
+    },
+    {
+      "question": "What is the population of India?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.998,
+      "is_unknown": true
+    },
+    {
+      "question": "Translate hello to Spanish.",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.999,
+      "is_unknown": true
+    },
+    {
+      "question": "What is your favourite food?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.747,
+      "is_unknown": true
+    },
+    {
+      "question": "What did you eat for breakfast?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "I created a web app that records daily expenses and shows monthly spending charts.",
+      "exact_match": 0,
+      "f1": 0.1905,
+      "confidence": 0.973,
+      "is_unknown": true
+    },
+    {
+      "question": "How do I lose weight?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.988,
+      "is_unknown": true
+    },
+    {
+      "question": "What is the best programming language?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.733,
+      "is_unknown": true
+    },
+    {
+      "question": "Tell me a joke.",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.746,
+      "is_unknown": true
+    },
+    {
+      "question": "What is the tallest building in the world?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 1.0,
+      "is_unknown": true
+    },
+    {
+      "question": "What is your blood group?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.773,
+      "is_unknown": true
+    },
+    {
+      "question": "Explain how neural networks work.",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.852,
+      "is_unknown": true
+    },
+    {
+      "question": "What is your religion?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "I live in Coimbatore, India.",
+      "exact_match": 0,
+      "f1": 0.1667,
+      "confidence": 0.876,
+      "is_unknown": true
+    },
+    {
+      "question": "Who is the president of the USA?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "Sorry, I don't have information about that.",
+      "exact_match": 1,
+      "f1": 1.0,
+      "confidence": 0.557,
+      "is_unknown": true
+    },
+    {
+      "question": "Where can I buy a laptop?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "I worked as Web Development Intern at BrightApps for 2 months. I built REST APIs and fixed bugs in a customer dashboard.",
+      "exact_match": 0,
+      "f1": 0.069,
+      "confidence": 0.979,
+      "is_unknown": true
+    },
+    {
+      "question": "What is your salary?",
+      "expected": "Sorry, I don't have information about that.",
+      "predicted": "I will graduate in 2028.",
+      "exact_match": 0,
+      "f1": 0.1667,
+      "confidence": 0.874,
+      "is_unknown": true
+    }
+  ]
+}

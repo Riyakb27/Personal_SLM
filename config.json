@@ -1,0 +1,28 @@
+{
+  "model": {
+    "vocab_size": 71,
+    "block_size": 224,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "dropout": 0.1
+  },
+  "training": {
+    "epochs": 300,
+    "batch_size": 16,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "patience": 30,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 128,
+    "dropout": 0.1,
+    "seed": 42,
+    "log_every": 5,
+    "best_epoch": 113,
+    "best_val_loss": 0.020687887822754505
+  },
+  "inference": {
+    "confidence_threshold": 0.8
+  }
+}

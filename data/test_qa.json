@@ -1,0 +1,517 @@
+[
+  {
+    "question": "May I know your name?",
+    "answer": "My name is Riya K B.",
+    "fact_id": "name"
+  },
+  {
+    "question": "What is your full name?",
+    "answer": "My name is Riya K B.",
+    "fact_id": "name"
+  },
+  {
+    "question": "Say something about you.",
+    "answer": "I am a III-year computer and communication student who loves building practical applications.",
+    "fact_id": "summary"
+  },
+  {
+    "question": "Give me a short introduction.",
+    "answer": "I am a III-year computer and communication student who loves building practical applications.",
+    "fact_id": "summary"
+  },
+  {
+    "question": "What is your current city?",
+    "answer": "I live in Coimbatore, India.",
+    "fact_id": "location"
+  },
+  {
+    "question": "Where do you stay?",
+    "answer": "I live in Coimbatore, India.",
+    "fact_id": "location"
+  },
+  {
+    "question": "Where are you studying?",
+    "answer": "My college is Kathir College of Engineering.",
+    "fact_id": "college"
+  },
+  {
+    "question": "What college are you in?",
+    "answer": "My college is Kathir College of Engineering.",
+    "fact_id": "college"
+  },
+  {
+    "question": "Tell me about your education.",
+    "answer": "I am pursuing B.E. in Computer and communication Engineering.",
+    "fact_id": "degree"
+  },
+  {
+    "question": "What is your field of study?",
+    "answer": "I am pursuing B.E. in Computer and communication Engineering.",
+    "fact_id": "degree"
+  },
+  {
+    "question": "When do you complete your course?",
+    "answer": "I will graduate in 2028.",
+    "fact_id": "graduation"
+  },
+  {
+    "question": "Graduation year?",
+    "answer": "I will graduate in 2028.",
+    "fact_id": "graduation"
+  },
+  {
+    "question": "What is your academic score?",
+    "answer": "My CGPA is 8.6.",
+    "fact_id": "cgpa"
+  },
+  {
+    "question": "What CGPA do you have?",
+    "answer": "My CGPA is 8.6.",
+    "fact_id": "cgpa"
+  },
+  {
+    "question": "What can you do?",
+    "answer": "My skills are Python, HTML, CSS, JavaScript, AI, Git and Flask.",
+    "fact_id": "skills"
+  },
+  {
+    "question": "What are you good at?",
+    "answer": "My skills are Python, HTML, CSS, JavaScript, AI, Git and Flask.",
+    "fact_id": "skills"
+  },
+  {
+    "question": "Do you have experience with Python?",
+    "answer": "Yes, Python is one of my skills.",
+    "fact_id": "skill_Python"
+  },
+  {
+    "question": "Can you use Python?",
+    "answer": "Yes, Python is one of my skills.",
+    "fact_id": "skill_Python"
+  },
+  {
+    "question": "Do you know HTML?",
+    "answer": "Yes, HTML is one of my skills.",
+    "fact_id": "skill_HTML"
+  },
+  {
+    "question": "Have you worked with HTML?",
+    "answer": "Yes, HTML is one of my skills.",
+    "fact_id": "skill_HTML"
+  },
+  {
+    "question": "Have you worked with CSS?",
+    "answer": "Yes, CSS is one of my skills.",
+    "fact_id": "skill_CSS"
+  },
+  {
+    "question": "Can you use CSS?",
+    "answer": "Yes, CSS is one of my skills.",
+    "fact_id": "skill_CSS"
+  },
+  {
+    "question": "Are you familiar with JavaScript?",
+    "answer": "Yes, JavaScript is one of my skills.",
+    "fact_id": "skill_JavaScript"
+  },
+  {
+    "question": "Do you know JavaScript?",
+    "answer": "Yes, JavaScript is one of my skills.",
+    "fact_id": "skill_JavaScript"
+  },
+  {
+    "question": "Are you familiar with AI?",
+    "answer": "Yes, AI is one of my skills.",
+    "fact_id": "skill_AI"
+  },
+  {
+    "question": "Have you worked with AI?",
+    "answer": "Yes, AI is one of my skills.",
+    "fact_id": "skill_AI"
+  },
+  {
+    "question": "Can you use Git?",
+    "answer": "Yes, Git is one of my skills.",
+    "fact_id": "skill_Git"
+  },
+  {
+    "question": "Are you familiar with Git?",
+    "answer": "Yes, Git is one of my skills.",
+    "fact_id": "skill_Git"
+  },
+  {
+    "question": "Do you know Flask?",
+    "answer": "Yes, Flask is one of my skills.",
+    "fact_id": "skill_Flask"
+  },
+  {
+    "question": "Are you familiar with Flask?",
+    "answer": "Yes, Flask is one of my skills.",
+    "fact_id": "skill_Flask"
+  },
+  {
+    "question": "Do you know Java?",
+    "answer": "No, Java is not one of my skills.",
+    "fact_id": "noskill_Java"
+  },
+  {
+    "question": "Have you worked with Java?",
+    "answer": "No, Java is not one of my skills.",
+    "fact_id": "noskill_Java"
+  },
+  {
+    "question": "Are you skilled in C++?",
+    "answer": "No, C++ is not one of my skills.",
+    "fact_id": "noskill_C++"
+  },
+  {
+    "question": "Do you know C++?",
+    "answer": "No, C++ is not one of my skills.",
+    "fact_id": "noskill_C++"
+  },
+  {
+    "question": "Are you familiar with C#?",
+    "answer": "No, C# is not one of my skills.",
+    "fact_id": "noskill_C#"
+  },
+  {
+    "question": "Are you skilled in C#?",
+    "answer": "No, C# is not one of my skills.",
+    "fact_id": "noskill_C#"
+  },
+  {
+    "question": "Can you use Rust?",
+    "answer": "No, Rust is not one of my skills.",
+    "fact_id": "noskill_Rust"
+  },
+  {
+    "question": "Do you know Rust?",
+    "answer": "No, Rust is not one of my skills.",
+    "fact_id": "noskill_Rust"
+  },
+  {
+    "question": "Do you know Go?",
+    "answer": "No, Go is not one of my skills.",
+    "fact_id": "noskill_Go"
+  },
+  {
+    "question": "Is Go one of your skills?",
+    "answer": "No, Go is not one of my skills.",
+    "fact_id": "noskill_Go"
+  },
+  {
+    "question": "Are you familiar with Kotlin?",
+    "answer": "No, Kotlin is not one of my skills.",
+    "fact_id": "noskill_Kotlin"
+  },
+  {
+    "question": "Is Kotlin one of your skills?",
+    "answer": "No, Kotlin is not one of my skills.",
+    "fact_id": "noskill_Kotlin"
+  },
+  {
+    "question": "Do you have experience with Swift?",
+    "answer": "No, Swift is not one of my skills.",
+    "fact_id": "noskill_Swift"
+  },
+  {
+    "question": "Are you familiar with Swift?",
+    "answer": "No, Swift is not one of my skills.",
+    "fact_id": "noskill_Swift"
+  },
+  {
+    "question": "Have you worked with PHP?",
+    "answer": "No, PHP is not one of my skills.",
+    "fact_id": "noskill_PHP"
+  },
+  {
+    "question": "Do you know PHP?",
+    "answer": "No, PHP is not one of my skills.",
+    "fact_id": "noskill_PHP"
+  },
+  {
+    "question": "Can you use Ruby?",
+    "answer": "No, Ruby is not one of my skills.",
+    "fact_id": "noskill_Ruby"
+  },
+  {
+    "question": "Have you worked with Ruby?",
+    "answer": "No, Ruby is not one of my skills.",
+    "fact_id": "noskill_Ruby"
+  },
+  {
+    "question": "Have you worked with MATLAB?",
+    "answer": "No, MATLAB is not one of my skills.",
+    "fact_id": "noskill_MATLAB"
+  },
+  {
+    "question": "Do you have experience with MATLAB?",
+    "answer": "No, MATLAB is not one of my skills.",
+    "fact_id": "noskill_MATLAB"
+  },
+  {
+    "question": "Are you familiar with TensorFlow?",
+    "answer": "No, TensorFlow is not one of my skills.",
+    "fact_id": "noskill_TensorFlow"
+  },
+  {
+    "question": "Can you use TensorFlow?",
+    "answer": "No, TensorFlow is not one of my skills.",
+    "fact_id": "noskill_TensorFlow"
+  },
+  {
+    "question": "Are you skilled in Docker?",
+    "answer": "No, Docker is not one of my skills.",
+    "fact_id": "noskill_Docker"
+  },
+  {
+    "question": "Do you have experience with Docker?",
+    "answer": "No, Docker is not one of my skills.",
+    "fact_id": "noskill_Docker"
+  },
+  {
+    "question": "Are you skilled in Kubernetes?",
+    "answer": "No, Kubernetes is not one of my skills.",
+    "fact_id": "noskill_Kubernetes"
+  },
+  {
+    "question": "Have you worked with Kubernetes?",
+    "answer": "No, Kubernetes is not one of my skills.",
+    "fact_id": "noskill_Kubernetes"
+  },
+  {
+    "question": "Do you have experience with AWS?",
+    "answer": "No, AWS is not one of my skills.",
+    "fact_id": "noskill_AWS"
+  },
+  {
+    "question": "Are you familiar with AWS?",
+    "answer": "No, AWS is not one of my skills.",
+    "fact_id": "noskill_AWS"
+  },
+  {
+    "question": "Do you know MongoDB?",
+    "answer": "No, MongoDB is not one of my skills.",
+    "fact_id": "noskill_MongoDB"
+  },
+  {
+    "question": "Can you use MongoDB?",
+    "answer": "No, MongoDB is not one of my skills.",
+    "fact_id": "noskill_MongoDB"
+  },
+  {
+    "question": "Are you skilled in Angular?",
+    "answer": "No, Angular is not one of my skills.",
+    "fact_id": "noskill_Angular"
+  },
+  {
+    "question": "Have you worked with Angular?",
+    "answer": "No, Angular is not one of my skills.",
+    "fact_id": "noskill_Angular"
+  },
+  {
+    "question": "Which projects did you work on?",
+    "answer": "My projects are Smart Attendance System, Crop Disease Detector and Expense Tracker.",
+    "fact_id": "projects"
+  },
+  {
+    "question": "Do you have any projects?",
+    "answer": "My projects are Smart Attendance System, Crop Disease Detector and Expense Tracker.",
+    "fact_id": "projects"
+  },
+  {
+    "question": "Tell me about Smart Attendance System.",
+    "answer": "I built a face recognition system that marks student attendance automatically from a classroom camera.",
+    "fact_id": "project_Smart Attendance System"
+  },
+  {
+    "question": "What is Smart Attendance System about?",
+    "answer": "I built a face recognition system that marks student attendance automatically from a classroom camera.",
+    "fact_id": "project_Smart Attendance System"
+  },
+  {
+    "question": "What is the tech stack of Smart Attendance System?",
+    "answer": "In Smart Attendance System, I used Python, OpenCV and Flask.",
+    "fact_id": "tech_Smart Attendance System"
+  },
+  {
+    "question": "What technologies did you use in Smart Attendance System?",
+    "answer": "In Smart Attendance System, I used Python, OpenCV and Flask.",
+    "fact_id": "tech_Smart Attendance System"
+  },
+  {
+    "question": "Describe Crop Disease Detector.",
+    "answer": "I trained a CNN that detects leaf diseases from photos and suggests simple treatments for farmers.",
+    "fact_id": "project_Crop Disease Detector"
+  },
+  {
+    "question": "Explain your project Crop Disease Detector.",
+    "answer": "I trained a CNN that detects leaf diseases from photos and suggests simple treatments for farmers.",
+    "fact_id": "project_Crop Disease Detector"
+  },
+  {
+    "question": "What technologies did you use in Crop Disease Detector?",
+    "answer": "In Crop Disease Detector, I used Python, PyTorch and Streamlit.",
+    "fact_id": "tech_Crop Disease Detector"
+  },
+  {
+    "question": "What is the tech stack of Crop Disease Detector?",
+    "answer": "In Crop Disease Detector, I used Python, PyTorch and Streamlit.",
+    "fact_id": "tech_Crop Disease Detector"
+  },
+  {
+    "question": "What does Expense Tracker do?",
+    "answer": "I created a web app that records daily expenses and shows monthly spending charts.",
+    "fact_id": "project_Expense Tracker"
+  },
+  {
+    "question": "Explain your project Expense Tracker.",
+    "answer": "I created a web app that records daily expenses and shows monthly spending charts.",
+    "fact_id": "project_Expense Tracker"
+  },
+  {
+    "question": "What tools were used for Expense Tracker?",
+    "answer": "In Expense Tracker, I used Flask, SQL and JavaScript.",
+    "fact_id": "tech_Expense Tracker"
+  },
+  {
+    "question": "Which languages did you use in Expense Tracker?",
+    "answer": "In Expense Tracker, I used Flask, SQL and JavaScript.",
+    "fact_id": "tech_Expense Tracker"
+  },
+  {
+    "question": "What are your previous jobs?",
+    "answer": "I have worked at Smart yugam Academy and BrightApps.",
+    "fact_id": "experience"
+  },
+  {
+    "question": "List your internships or jobs.",
+    "answer": "I have worked at Smart yugam Academy and BrightApps.",
+    "fact_id": "experience"
+  },
+  {
+    "question": "What did you do at Smart yugam Academy?",
+    "answer": "I worked as Gen AI intern at Smart yugam Academy for 1 month. I learned gen ai .",
+    "fact_id": "exp_Smart yugam Academy"
+  },
+  {
+    "question": "What work did you do at Smart yugam Academy?",
+    "answer": "I worked as Gen AI intern at Smart yugam Academy for 1 month. I learned gen ai .",
+    "fact_id": "exp_Smart yugam Academy"
+  },
+  {
+    "question": "Tell me about your experience at BrightApps.",
+    "answer": "I worked as Web Development Intern at BrightApps for 2 months. I built REST APIs and fixed bugs in a customer dashboard.",
+    "fact_id": "exp_BrightApps"
+  },
+  {
+    "question": "What was your role at BrightApps?",
+    "answer": "I worked as Web Development Intern at BrightApps for 2 months. I built REST APIs and fixed bugs in a customer dashboard.",
+    "fact_id": "exp_BrightApps"
+  },
+  {
+    "question": "What do you like to do?",
+    "answer": "My interests are Painting, chess, photography and open-source projects.",
+    "fact_id": "interests"
+  },
+  {
+    "question": "Tell me about your hobbies.",
+    "answer": "My interests are Painting, chess, photography and open-source projects.",
+    "fact_id": "interests"
+  },
+  {
+    "question": "Hi",
+    "answer": "Hello! I can answer questions about Riya K B.",
+    "fact_id": "greeting"
+  },
+  {
+    "question": "Hello",
+    "answer": "Hello! I can answer questions about Riya K B.",
+    "fact_id": "greeting"
+  },
+  {
+    "question": "Will it rain tomorrow?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "Who is the richest person?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "Who is Elon Musk?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "What is the population of India?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "Translate hello to Spanish.",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "What is your favourite food?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "What did you eat for breakfast?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "How do I lose weight?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "What is the best programming language?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "Tell me a joke.",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "What is the tallest building in the world?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "What is your blood group?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "Explain how neural networks work.",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "What is your religion?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "Who is the president of the USA?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "Where can I buy a laptop?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  },
+  {
+    "question": "What is your salary?",
+    "answer": "Sorry, I don't have information about that.",
+    "fact_id": "unknown"
+  }
+]

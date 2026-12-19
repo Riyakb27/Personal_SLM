@@ -1,0 +1,45 @@
+{
+  "name": "Riya K B",
+  "summary": "I am a III-year computer and communication student who loves building practical applications.",
+  "location": "Coimbatore, India",
+  "education": {
+    "degree": "B.E.",
+    "branch": "Computer and communication Engineering",
+    "college": "Kathir College of Engineering",
+    "graduation_year": "2028",
+    "cgpa": "8.6"
+  },
+  "skills": ["Python", "HTML", "CSS","JavaScript" ,"AI", "Git", "Flask"],
+  "projects": [
+    {
+      "name": "Smart Attendance System",
+      "description": "I built a face recognition system that marks student attendance automatically from a classroom camera.",
+      "technologies": ["Python", "OpenCV", "Flask"]
+    },
+    {
+      "name": "Crop Disease Detector",
+      "description": "I trained a CNN that detects leaf diseases from photos and suggests simple treatments for farmers.",
+      "technologies": ["Python", "PyTorch", "Streamlit"]
+    },
+    {
+      "name": "Expense Tracker",
+      "description": "I created a web app that records daily expenses and shows monthly spending charts.",
+      "technologies": ["Flask", "SQL", "JavaScript"]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Gen AI intern",
+      "company": "Smart yugam Academy",
+      "duration": "1 month",
+      "description": "I learned gen ai ."
+    },
+    {
+      "role": "Web Development Intern",
+      "company": "BrightApps",
+      "duration": "2 months",
+      "description": "I built REST APIs and fixed bugs in a customer dashboard."
+    }
+  ],
+  "interests": ["Painting", "chess", "photography", "open-source projects"]
+}

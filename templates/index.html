@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal SLM</title>
+<style>
+:root{--bg:#f4f5fb;--panel:#fff;--text:#1c2033;--muted:#6b7190;--line:#e4e6f2;--accent:#5b5bf0;--accent2:#8b5cf6;--bot:#eef0fb;--warn:#b45309;--warnbg:#fef3c7;--shadow:0 10px 30px rgba(40,45,90,.08)}
+[data-theme=dark]{--bg:#0f1220;--panel:#181c2f;--text:#e8eaf6;--muted:#9aa1c4;--line:#2a2f4a;--bot:#222741;--warn:#fbbf24;--warnbg:#3a2f12;--shadow:0 10px 30px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);height:100vh;display:flex;transition:background .3s}
+.app{display:grid;grid-template-columns:330px 1fr;gap:20px;width:100%;max-width:1200px;margin:auto;padding:20px;height:100vh}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+aside{padding:26px;overflow-y:auto}
+.avatar{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;display:grid;place-items:center;font-size:28px;font-weight:700;margin-bottom:14px}
+h1{font-size:22px}.sub{color:var(--muted);font-size:14px;margin:6px 0 18px;line-height:1.5}
+.meta{font-size:13px;color:var(--muted);margin:8px 0}.meta b{color:var(--text);display:block;font-size:14px;font-weight:600}
+h3{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{background:var(--bot);padding:5px 11px;border-radius:99px;font-size:12px}
+.slider label{display:flex;justify-content:space-between;font-size:13px}input[type=range]{width:100%;accent-color:var(--accent);margin-top:8px}
+.hint{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4}
+main{display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;border-bottom:1px solid var(--line)}
+.title{display:flex;align-items:center;gap:10px;font-weight:600}.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.btns button{background:none;border:1px solid var(--line);color:var(--text);padding:7px 12px;border-radius:10px;cursor:pointer;font-size:13px;margin-left:6px;transition:.2s}
+.btns button:hover{border-color:var(--accent);color:var(--accent)}
+#chat{flex:1;overflow-y:auto;padding:24px 22px;display:flex;flex-direction:column;gap:14px;scroll-behavior:smooth}
+.msg{max-width:78%;animation:pop .3s ease}.msg .b{padding:12px 16px;border-radius:18px;line-height:1.55;font-size:15px;white-space:pre-wrap}
+.msg.user{align-self:flex-end}.msg.user .b{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-bottom-right-radius:5px}
+.msg.bot .b{background:var(--bot);border-bottom-left-radius:5px}.msg.bot.refuse .b{background:var(--warnbg);color:var(--warn)}
+.info{font-size:11px;color:var(--muted);margin:4px 6px;display:flex;gap:8px}.msg.user .info{justify-content:flex-end}
+.typing .b{display:flex;gap:5px;padding:16px}.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:bl 1.2s infinite}
+.typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+@keyframes bl{0%,80%,100%{opacity:.25;transform:translateY(0)}40%{opacity:1;transform:translateY(-4px)}}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.welcome{margin:auto;text-align:center;max-width:460px}.welcome h2{font-size:24px;margin-bottom:8px}.welcome p{color:var(--muted);font-size:14px;margin-bottom:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 14px;border-radius:99px;font-size:13px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+form{display:flex;gap:10px;padding:16px 22px;border-top:1px solid var(--line)}
+input[type=text]{flex:1;padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:15px;outline:none;transition:.2s}
+input[type=text]:focus{border-color:var(--accent);box-shadow:0 0 0 4px rgba(91,91,240,.15)}
+form button{padding:0 24px;border:0;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:600;cursor:pointer;transition:.2s}
+form button:hover{filter:brightness(1.1);transform:translateY(-1px)}form button:disabled{opacity:.5;cursor:wait}
+@media(max-width:860px){body{height:auto}.app{grid-template-columns:1fr;height:auto;padding:12px}aside{order:2}main{height:80vh}.msg{max-width:90%}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="card">
+    <div class="avatar" id="avatar">?</div>
+    <h1 id="name">Loading...</h1>
+    <p class="sub" id="summary"></p>
+    <div class="meta">Education<b id="degree"></b></div>
+    <div class="meta">College<b id="college"></b></div>
+    <div class="meta">Location<b id="location"></b></div>
+    <h3>Skills</h3><div class="tags" id="skills"></div>
+    <h3>Interests</h3><div class="tags" id="interests"></div>
+    <h3>Answer strictness</h3>
+    <div class="slider"><label><span>Refuse when unsure</span><span id="cv">0.00</span></label>
+      <input type="range" id="conf" min="0" max="1" step="0.01" value="0">
+      <p class="hint">Higher = fewer wrong answers but more "I don't know". Lower = answers more often.</p></div>
+    <p class="hint" style="margin-top:18px" id="params"></p>
+  </aside>
+  <main class="card">
+    <header><div class="title"><span class="dot"></span>Personal SLM <span style="color:var(--muted);font-weight:400;font-size:13px">trained from scratch, runs offline</span></div>
+      <div class="btns"><button id="theme">Dark mode</button><button id="clear">Clear chat</button></div></header>
+    <div id="chat"></div>
+    <form id="f"><input type="text" id="q" placeholder="Ask a question..." autocomplete="off" maxlength="200" autofocus><button id="send">Send</button></form>
+  </main>
+</div>
+<script>
+const $=id=>document.getElementById(id), chat=$("chat");
+const SUGGEST=["What is your name?","Which college do you study in?","What are your skills?","Tell me about your projects.","What are your interests?","What is the capital of France?"];
+const time=()=>new Date().toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+function welcome(name){
+  chat.innerHTML=`<div class="welcome"><h2>Hi, ask me about ${name||"me"}</h2><p>I am a tiny language model trained from scratch on one personal profile. I only know what I was taught, so try a few questions below.</p><div class="chips"></div></div>`;
+  SUGGEST.forEach(s=>{const b=document.createElement("button");b.className="chip";b.textContent=s;b.onclick=()=>ask(s);chat.querySelector(".chips").append(b)});
+}
+function add(role,text,extra=""){
+  chat.querySelector(".welcome")?.remove();
+  const d=document.createElement("div");d.className="msg "+role+" "+extra;
+  d.innerHTML=`<div class="b"></div><div class="info"></div>`;
+  d.querySelector(".b").textContent=text;d.querySelector(".info").textContent=time();
+  chat.append(d);chat.scrollTop=chat.scrollHeight;return d;
+}
+async function ask(q){
+  q=q.trim();if(!q)return;$("q").value="";$("send").disabled=true;
+  add("user",q);
+  const t=document.createElement("div");t.className="msg bot typing";t.innerHTML='<div class="b"><i></i><i></i><i></i></div>';chat.append(t);chat.scrollTop=chat.scrollHeight;
+  try{
+    const r=await fetch("/api/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q,min_confidence:parseFloat($("conf").value)})});
+    const d=await r.json();await sleep(250);t.remove();
+    const refuse=d.answer.startsWith("Sorry, I don't have");
+    const m=add("bot","",refuse?"refuse":"");
+    for(let i=1;i<=d.answer.length;i++){m.querySelector(".b").textContent=d.answer.slice(0,i);chat.scrollTop=chat.scrollHeight;await sleep(12)}
+    m.querySelector(".info").textContent=time()+"  ·  confidence "+Math.round(d.confidence*100)+"%";
+  }catch(e){t.remove();add("bot","Could not reach the model. Is app.py still running?","refuse")}
+  $("send").disabled=false;$("q").focus();
+}
+$("f").onsubmit=e=>{e.preventDefault();ask($("q").value)};
+$("clear").onclick=()=>welcome($("name").textContent);
+$("conf").oninput=e=>$("cv").textContent=(+e.target.value).toFixed(2);
+$("theme").onclick=()=>{const dk=document.documentElement.dataset.theme==="dark";document.documentElement.dataset.theme=dk?"":"dark";$("theme").textContent=dk?"Dark mode":"Light mode"};
+fetch("/api/profile").then(r=>r.json()).then(p=>{
+  $("name").textContent=p.name;$("avatar").textContent=(p.name||"?")[0].toUpperCase();$("summary").textContent=p.summary;
+  $("degree").textContent=p.degree;$("college").textContent=p.college;$("location").textContent=p.location;
+  const tags=(id,a)=>a.forEach(x=>{const s=document.createElement("span");s.className="tag";s.textContent=x;$(id).append(s)});
+  tags("skills",p.skills);tags("interests",p.interests);
+  $("conf").value=p.default_confidence;$("cv").textContent=(+p.default_confidence).toFixed(2);
+  $("params").textContent="Model: "+p.params.toLocaleString()+" parameters";
+  document.title=p.name+" · Personal SLM";welcome(p.name);
+});
+</script>
+</body>
+</html>
